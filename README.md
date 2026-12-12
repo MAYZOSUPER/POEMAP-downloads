@@ -1,10 +1,10 @@
 # POEMAP · навигатор кампании Path of Exile 2
 
-**Версия 1.4.0 для тестирования · Windows x64 · русский / English · акты 1–6**
+**Версия 1.4.1 для тестирования · Windows x64 · русский / English · акты 1–6**
 
 POEMAP подсказывает, что сделать в текущей зоне, с кем поговорить и куда перейти. Можно начать с любого акта и вести отдельный список наград для каждого персонажа.
 
-**[Скачать Portable без установки](https://github.com/MAYZOSUPER/POEMAP-downloads/releases/download/v1.4.0/PoE2Navigator-Portable-1.4.0-x64.exe)** · [Установщик](https://github.com/MAYZOSUPER/POEMAP-downloads/releases/download/v1.4.0/PoE2Navigator-Setup-1.4.0-x64.exe) · [SHA-256](https://github.com/MAYZOSUPER/POEMAP-downloads/releases/download/v1.4.0/SHA256SUMS.txt) · [Все версии](https://github.com/MAYZOSUPER/POEMAP-downloads/releases)
+**[Скачать Portable без установки](https://github.com/MAYZOSUPER/POEMAP-downloads/releases/download/v1.4.1/PoE2Navigator-Portable-1.4.1-x64.exe)** · [Установщик](https://github.com/MAYZOSUPER/POEMAP-downloads/releases/download/v1.4.1/PoE2Navigator-Setup-1.4.1-x64.exe) · [SHA-256](https://github.com/MAYZOSUPER/POEMAP-downloads/releases/download/v1.4.1/SHA256SUMS.txt) · [Все версии](https://github.com/MAYZOSUPER/POEMAP-downloads/releases)
 
 Для запуска нужен только один из двух файлов EXE. Сборка без цифровой подписи. Архивы Source code на странице релиза содержат документацию и снимки интерфейса.
 
@@ -18,6 +18,12 @@ POEMAP подсказывает, что сделать в текущей зон�
 4. Нажми **Alt+M**, чтобы открыть путь по зоне. После выполнения цели нажми **Alt+C**. Если ошибся, используй **Alt+Z**.
 
 ![Гавань Ориата, порядок действий и следующий переход](images/harbour-route.png)
+
+## Русские подсказки с английскими именами
+
+В **Alt+N → Настройки** выбери **Язык интерфейса → Русский** и **Язык игры → Английский**. В версии 1.4.1 POEMAP распознаёт имена в разных падежах. Если ты играешь на русском, оставь русский язык игры.
+
+![The Hooded One и Cedrus в компактном режиме](images/mixed-harbour.png)
 
 ## Посмотреть маршрут заранее
 
