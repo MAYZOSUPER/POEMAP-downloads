@@ -1,10 +1,10 @@
 # POEMAP · навигатор кампании Path of Exile 2
 
-**Версия 1.4.1 для тестирования · Windows x64 · русский / English · акты 1–6**
+**Версия 1.4.2 для тестирования · Windows x64 · русский / English · акты 1–6**
 
 POEMAP подсказывает, что сделать в текущей зоне, с кем поговорить и куда перейти. Можно начать с любого акта и вести отдельный список наград для каждого персонажа.
 
-**[Скачать Portable без установки](https://github.com/MAYZOSUPER/POEMAP-downloads/releases/download/v1.4.1/PoE2Navigator-Portable-1.4.1-x64.exe)** · [Установщик](https://github.com/MAYZOSUPER/POEMAP-downloads/releases/download/v1.4.1/PoE2Navigator-Setup-1.4.1-x64.exe) · [SHA-256](https://github.com/MAYZOSUPER/POEMAP-downloads/releases/download/v1.4.1/SHA256SUMS.txt) · [Все версии](https://github.com/MAYZOSUPER/POEMAP-downloads/releases)
+**[Скачать Portable без установки](https://github.com/MAYZOSUPER/POEMAP-downloads/releases/download/v1.4.2/PoE2Navigator-Portable-1.4.2-x64.exe)** · [Установщик](https://github.com/MAYZOSUPER/POEMAP-downloads/releases/download/v1.4.2/PoE2Navigator-Setup-1.4.2-x64.exe) · [SHA-256](https://github.com/MAYZOSUPER/POEMAP-downloads/releases/download/v1.4.2/SHA256SUMS.txt) · [Все версии](https://github.com/MAYZOSUPER/POEMAP-downloads/releases)
 
 Для запуска нужен только один из двух файлов EXE. Сборка без цифровой подписи. Архивы Source code на странице релиза содержат документацию и снимки интерфейса.
 
@@ -21,9 +21,17 @@ POEMAP подсказывает, что сделать в текущей зон�
 
 ## Русские подсказки с английскими именами
 
-В **Alt+N → Настройки** выбери **Язык интерфейса → Русский** и **Язык игры → Английский**. В версии 1.4.1 POEMAP распознаёт имена в разных падежах. Если ты играешь на русском, оставь русский язык игры.
+В **Alt+N → Настройки** выбери **Язык интерфейса → Русский** и **Язык игры → Английский**. POEMAP распознаёт имена в разных падежах. Если ты играешь на русском, оставь русский язык игры.
 
-![The Hooded One и Cedrus в компактном режиме](images/mixed-harbour.png)
+## Где взять ключ от Locked Trunk в акте 5
+
+На первом шаге в **Oriath Harbour** в компактной панели видна подсказка **По желанию**. Найди в гавани редкого противника **The Admiral**, победи его и подбери **Seafarer's Key**. Вернись на пустой корабль **The Fair Marylene** и открой **Locked Trunk**. Если спешишь по сюжету, сундук можно пропустить.
+
+Подробности доступны в **Alt+M** и **Alt+N → Маршрут**. Подсказка остаётся на экране, пока выбран этот шаг. POEMAP не определяет, открыт ли сундук, и не добавляет его в три сюжетные цели.
+
+[События гавани](https://poe2db.tw/us/Oriath_Harbour) · [Сюжетные цели](https://poe2db.tw/us/The_Siege_of_Oriath) · [Видео о ключе и сундуке](https://www.youtube.com/watch?v=z0ix8jGldUY)
+
+![Подсказка о сундуке в компактном режиме](images/mixed-harbour.png)
 
 ## Посмотреть маршрут заранее
 
